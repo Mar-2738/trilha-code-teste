@@ -1,0 +1,15 @@
+/* ferramentas.css - só o que é exclusivo da tela com a lista de ferramentas */
+
+.topo-acoes { display: flex; align-items: center; gap: 12px; }
+.busca { width: 220px; height: 40px; padding: 0 16px; border: 0; border-radius: 999px; background: #FFFFFF; font-family: inherit; font-size: 13px; color: #111827; }
+.avatar--topo { width: 36px; height: 36px; }
+
+/* grade que rola para o lado: 2 linhas fixas, e as colunas vão aparecendo conforme tem mais cards.
+   grid-auto-flow: column = preenche de cima para baixo e depois vai para a próxima coluna. */
+.grade-ferramentas { display: grid; grid-template-rows: repeat(2, auto); grid-auto-flow: column; grid-auto-columns: 340px; gap: 20px; overflow-x: auto; padding-bottom: 14px; }
+
+
+/* cores que só esta tela usa */
+.capa--verde-agua { background: #CCFBF1; }
+
+.dica-rolagem { margin-top: 6px; font-size: 12px; font-weight: 600; }

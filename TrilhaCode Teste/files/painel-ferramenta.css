@@ -1,0 +1,27 @@
+/* painel-ferramenta.css - compartilhado pelas telas de ferramenta:
+   o material fica à esquerda e o resultado (chat, quiz, resumo...) à direita */
+
+.ferramenta { display: flex; gap: 24px; align-items: flex-start; }
+
+/* painel da esquerda: largura fixa, itens empilhados com 20px entre eles */
+.painel-material { width: 340px; flex-shrink: 0; display: flex; flex-direction: column; gap: 20px; }
+.cartao .sem-margem { margin: 4px 0 0; }
+
+/* lista de materiais: cada material é um radio escondido + um label que vira o cartãozinho */
+.materiais { display: flex; flex-direction: column; gap: 8px; }
+.materiais input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.material { display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; border: 1px solid #E5E7EB; border-radius: 12px; font-size: 13px; cursor: pointer; }
+.material small { font-size: 11px; color: #6B7280; }
+.materiais input:checked + .material { background: #F5F6FF; border-color: #4F46E5; }
+.materiais input:focus-visible + .material { outline: 3px solid #111827; outline-offset: 2px; }
+.link-enviar { font-size: 13px; font-weight: 600; color: #4F46E5; text-decoration: none; }
+
+/* painel da direita: ocupa o que sobrar. min-width: 0 evita que conteúdo largo estique o painel */
+.painel-resultado { flex: 1; min-width: 0; }
+.cabecalho-resultado { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 18px; }
+.cabecalho-resultado .contagem { font-size: 13px; color: #4B5563; }
+
+/* abas (Quiz | Flashcards): dois botões dentro de uma pílula cinza */
+.abas { display: inline-flex; padding: 4px; gap: 4px; background: #F3F4F6; border-radius: 10px; }
+.abas button { border: 0; background: none; border-radius: 8px; padding: 8px 16px; font-family: inherit; font-size: 13px; font-weight: 500; color: #374151; cursor: pointer; }
+.abas .aba-ativa { background: #FFFFFF; color: #4F46E5; font-weight: 600; }

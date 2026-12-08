@@ -1,0 +1,14 @@
+/* publicar-projeto.css - só o que é exclusivo desta tela */
+
+/* formulário à esquerda, prévia à direita */
+.publicar { display: flex; gap: 28px; align-items: flex-start; }
+.form-projeto { flex: 1; max-width: 760px; display: flex; flex-direction: column; gap: 18px; }
+.duas-colunas { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+
+
+
+.acoes-form { display: flex; justify-content: flex-end; gap: 10px; }
+
+/* prévia */
+.previa { width: 340px; flex-shrink: 0; }
+.previa-titulo { font-size: 13px; font-weight: 600; margin-bottom: 10px; }

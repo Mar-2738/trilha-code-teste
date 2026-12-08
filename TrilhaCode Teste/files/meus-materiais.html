@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<!-- ↑ Avisa ao navegador: "este arquivo é HTML5". Sempre a primeira linha. -->
+<html lang="pt-BR">
+<!-- <html> envolve a página inteira. lang="pt-BR" diz que o texto está em português
+     do Brasil (ajuda leitores de tela e o corretor do navegador). -->
+
+<head>
+  <!-- <head> = informações SOBRE a página. Nada daqui aparece na tela, exceto o <title> na aba. -->
+
+  <meta charset="UTF-8">
+  <!-- Define a "tabela de letras" da página. UTF-8 permite acentos e ç sem quebrar. -->
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Faz a página se ajustar à largura da tela do celular, em vez de aparecer minúscula. -->
+
+  <title>Meus materiais - TrilhaCode</title>
+  <!-- Texto que aparece na aba do navegador. -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Carrega a fonte Inter do Google Fonts (pesos 400, 500, 600 e 700). -->
+
+  <link rel="stylesheet" href="style.css">
+  <!-- Liga este HTML ao arquivo de estilos. href="style.css" = o arquivo está na MESMA pasta. -->
+</head>
+
+<body>
+  <!-- <body> = tudo o que aparece na tela. -->
+
+  <!-- .layout é a "caixa mãe": coloca a barra lateral e o conteúdo lado a lado. -->
+  <div class="layout">
+
+    <!-- ========== BARRA LATERAL (igual em todas as telas) ========== -->
+    <aside class="sidebar">
+      <!-- <aside> = conteúdo ao lado do principal (aqui, o menu). -->
+
+      <div class="logo">
+        <span class="logo-icone"></span> <!-- quadradinho roxo (só visual, o CSS pinta) -->
+        TrilhaCode
+      </div>
+
+      <nav class="menu" aria-label="Menu principal">
+        <!-- <nav> = bloco de links de navegação. aria-label dá um nome ao menu para leitores de tela. -->
+
+        <p class="menu-titulo">ESTUDAR</p>
+        <a class="menu-item" href="#">Início</a>
+        <a class="menu-item" href="#">Ferramentas</a>
+        <a class="menu-item" href="#">Minha trilha</a>
+
+        <!-- "ativo" marca a página em que a pessoa está. Em cada tela, mude só ONDE ele fica. -->
+        <a class="menu-item ativo" href="#" aria-current="page">Meus materiais</a>
+
+        <p class="menu-titulo">COMUNIDADE</p>
+        <a class="menu-item" href="#">Mural de projetos</a>
+        <a class="menu-item" href="#">Comunidade</a>
+        <a class="menu-item menu-item--rosa" href="#">Mulheres na Tech</a>
+        <a class="menu-item" href="#">Recomendações</a>
+      </nav>
+
+      <a class="menu-item rodape-menu" href="#">Configurações</a>
+    </aside>
+
+    <!-- ========== CONTEÚDO PRINCIPAL (muda em cada tela) ========== -->
+    <main class="conteudo">
+      <!-- <main> = o conteúdo principal da página. Só existe um por página. -->
+
+      <header class="topo">
+        <!-- <header> aqui = cabeçalho desta tela (título + botão). -->
+        <div>
+          <h1>Meus materiais</h1> <!-- h1 = título principal. Use só um por página. -->
+          <p class="subtitulo">Tudo que você já enviou, em um só lugar. Use esses arquivos nas ferramentas de estudo.</p>
+        </div>
+        <button class="botao botao-primario" type="button">+ Enviar material</button>
+      </header>
+
+      <!-- Filtros por tipo de arquivo. "chip--ativo" marca o filtro selecionado. -->
+      <div class="filtros">
+        <button class="chip chip--ativo" type="button">Todos</button>
+        <button class="chip" type="button">PDF</button>
+        <button class="chip" type="button">Slides</button>
+        <button class="chip" type="button">Documentos</button>
+      </div>
+
+      <!-- Cartão branco que guarda a tabela. -->
+      <section class="cartao">
+        <table class="tabela">
+          <!-- <table> = tabela. Dentro: <thead> (cabeçalho), <tbody> (linhas de dados). -->
+          <thead>
+            <tr> <!-- tr = uma LINHA -->
+              <th scope="col">Nome</th> <!-- th = célula de CABEÇALHO; scope="col" diz que é título de coluna -->
+              <th scope="col">Tipo</th>
+              <th scope="col">Tamanho</th>
+              <th scope="col">Enviado em</th>
+              <th scope="col" class="coluna-acoes">Ações</th>
+            </tr>
+          </thead>
+
+          <tbody>
+            <tr>
+              <td class="nome">Lógica de Programação.pdf</td> <!-- td = célula de DADO -->
+              <td><span class="etiqueta etiqueta--pdf">PDF</span></td>
+              <td>2,4 MB</td>
+              <td>12/11/2026</td>
+              <td class="coluna-acoes">
+                <button class="botao botao-secundario botao-pequeno" type="button">Editar</button>
+                <button class="botao botao-secundario botao-pequeno botao-perigo" type="button">Excluir</button>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="nome">Introdução ao Java.pdf</td>
+              <td><span class="etiqueta etiqueta--pdf">PDF</span></td>
+              <td>3,1 MB</td>
+              <td>05/11/2026</td>
+              <td class="coluna-acoes">
+                <button class="botao botao-secundario botao-pequeno" type="button">Editar</button>
+                <button class="botao botao-secundario botao-pequeno botao-perigo" type="button">Excluir</button>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="nome">Banco de Dados MySQL.pptx</td>
+              <td><span class="etiqueta etiqueta--slides">Slides</span></td>
+              <td>5,8 MB</td>
+              <td>29/10/2026</td>
+              <td class="coluna-acoes">
+                <button class="botao botao-secundario botao-pequeno" type="button">Editar</button>
+                <button class="botao botao-secundario botao-pequeno botao-perigo" type="button">Excluir</button>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="nome">Resumo de HTML e CSS.docx</td>
+              <td><span class="etiqueta etiqueta--doc">Documento</span></td>
+              <td>0,9 MB</td>
+              <td>21/10/2026</td>
+              <td class="coluna-acoes">
+                <button class="botao botao-secundario botao-pequeno" type="button">Editar</button>
+                <button class="botao botao-secundario botao-pequeno botao-perigo" type="button">Excluir</button>
+              </td>
+            </tr>
+
+            <tr>
+              <td class="nome">Apostila de Algoritmos.pdf</td>
+              <td><span class="etiqueta etiqueta--pdf">PDF</span></td>
+              <td>1,7 MB</td>
+              <td>14/10/2026</td>
+              <td class="coluna-acoes">
+                <button class="botao botao-secundario botao-pequeno" type="button">Editar</button>
+                <button class="botao botao-secundario botao-pequeno botao-perigo" type="button">Excluir</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+
+        <p class="rodape-tabela">Mostrando 5 de 5 materiais</p>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

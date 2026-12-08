@@ -1,0 +1,38 @@
+/* cadastro.css - segui o mesmo raciocínio do meu tela-login.css: nomes de classe iguais */
+
+body { background-color: #8197F9; font-family: "Inter", sans-serif; color: #111827; padding: 24px; min-height: 100vh; display: flex; flex-direction: column; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+.logo { display: inline-flex; align-items: center; gap: 10px; font-size: 20px; font-weight: 700; color: #111827; text-decoration: none; }
+.logo-icone { width: 32px; height: 32px; border-radius: 9px; background: #4F46E5; }
+
+/* lado esquerdo e lado direito lado a lado, centralizados na vertical (o main ocupa a altura que sobra) */
+main { width: 100%; max-width: 1100px; margin: 0 auto; flex: 1; display: flex; align-items: center; justify-content: space-between; gap: 48px; }
+
+.texto-esquerdo { max-width: 480px; }
+.texto-esquerdo h1 { font-size: 40px; line-height: 1.15; margin-bottom: 14px; }
+.texto-esquerdo p { font-size: 16px; line-height: 1.5; }
+
+.caixa-login { width: 100%; max-width: 420px; background-color: #FFFFFF; border-radius: 20px; padding: 32px 28px; }
+.caixa-login h2 { font-size: 28px; margin-top: 18px; margin-bottom: 6px; }
+.subtitulo { font-size: 14px; color: #4B5563; margin-bottom: 20px; }
+
+/* "Passo 1 de 2" e a barra de progresso */
+.passo { font-size: 12px; font-weight: 600; letter-spacing: 1px; color: #4F46E5; margin-bottom: 8px; }
+.barra { height: 6px; border-radius: 3px; background: #E5E7EB; }
+.barra-preenchida { display: block; width: 50%; height: 100%; border-radius: 3px; background: #4F46E5; }
+
+.campo { display: flex; flex-direction: column; margin-bottom: 14px; }
+.campo label { font-size: 14px; font-weight: 600; margin-bottom: 6px; }
+.campo input { height: 42px; padding: 0 12px; border: 1px solid #d1d5db; border-radius: 10px; font-family: inherit; }
+.dica { margin-top: 6px; font-size: 12px; color: #4B5563; }
+
+.btn-entrar { width: 100%; padding: 12px; background-color: #4F46E5; color: #FFFFFF; border: none; border-radius: 10px; cursor: pointer; font-family: inherit; font-size: 15px; font-weight: 600; margin-top: 6px; }
+.btn-entrar:hover { background-color: #4338ca; }
+
+.aviso { margin-top: 16px; text-align: center; font-size: 12px; color: #4B5563; }
+.linha-divisor { border: none; border-top: 1px solid #e5e7eb; margin: 16px 0 14px; }
+.rodape-card { text-align: center; font-size: 14px; }
+.link-roxo { color: #4338ca; font-weight: 600; text-decoration: none; }
+
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid #111827; outline-offset: 2px; }

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mural de projetos - TrilhaCode</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- primeiro o base.css (o que se repete), depois o css da tela (que pode sobrescrever o base) -->
+    <link rel="stylesheet" href="base.css">
+    <link rel="stylesheet" href="mural-projetos.css">
+</head>
+<body>
+    <!-- .layout é a caixa mãe: barra lateral e conteúdo lado a lado -->
+    <div class="layout">
+        <!-- barra lateral: é igual em todas as telas, só muda onde fica o "ativo" -->
+        <aside class="sidebar">
+            <div class="logo"><span class="logo-icone"></span>TrilhaCode</div>
+            <nav class="menu" aria-label="Menu principal">
+                <p class="menu-titulo">ESTUDAR</p>
+                <a class="menu-item" href="inicio.html">Início</a>
+                <a class="menu-item" href="ferramentas.html">Ferramentas</a>
+                <a class="menu-item" href="minha-trilha.html">Minha trilha</a>
+                <a class="menu-item" href="meus-materiais.html">Meus materiais</a>
+                <p class="menu-titulo">COMUNIDADE</p>
+                <a class="menu-item ativo" href="mural-projetos.html" aria-current="page">Mural de projetos</a>
+                <a class="menu-item" href="comunidade.html">Comunidade</a>
+                <a class="menu-item menu-item--rosa" href="mulheres-na-tech.html">Mulheres na Tech</a>
+                <a class="menu-item" href="recomendacoes.html">Recomendações</a>
+            </nav>
+            <a class="menu-item rodape-menu" href="perfil-configuracao.html">Configurações</a>
+        </aside>
+
+        <main class="conteudo">
+            <header class="topo">
+                <div>
+                    <h1>Mural de projetos</h1>
+                    <p class="subtitulo">Publique o que você está construindo e encontre pessoas para colaborar.</p>
+                </div>
+                <div class="topo-acoes">
+                    <form action="#" role="search">
+                        <input class="busca" type="search" name="busca" placeholder="Buscar projetos..." aria-label="Buscar projetos">
+                    </form>
+                    <a class="botao botao-primario botao-pilula" href="publicar-projeto.html">+ Publicar projeto</a>
+                </div>
+            </header>
+
+            <!-- filtros: cada um é um botão (depois o JS filtra os cards) -->
+            <div class="filtros">
+            <button class="chip chip--ativo" type="button">Todos</button>
+            <button class="chip" type="button">Procurando parceiros</button>
+            <button class="chip" type="button">Jogos</button>
+            <button class="chip" type="button">Sites</button>
+            <button class="chip" type="button">Apps</button>
+            <button class="chip" type="button">Para iniciantes</button>
+            </div>
+
+            <!-- cada projeto é um <article>: um conteúdo que faria sentido sozinho -->
+            <section class="grade-projetos" aria-label="Projetos publicados">
+            <article class="card-projeto">
+                <div class="capa capa--lilas"><span class="capa-tag">Jogo</span><span class="capa-legenda">espaço para print / capa</span></div>
+                <div class="card-corpo">
+                    <ul class="tecnologias"><li class="etiqueta etiqueta--tec">Python</li><li class="etiqueta etiqueta--tec">Pygame</li></ul>
+                    <h2>Jogo de nave espacial</h2>
+                    <p class="descricao-card">Um jogo 2D em que você desvia de meteoros e coleta energia. Falta criar as fases e a música.</p>
+                    <div class="autor"><span class="avatar" aria-hidden="true">MS</span>Marina S. <span class="tempo">· há 2 dias</span></div>
+                    <footer class="card-rodape"><span class="status status--verde">Procurando 2 pessoas</span><a class="botao botao-primario botao-pequeno" href="pagina-projeto.html">Quero ajudar</a></footer>
+                </div>
+            </article>
+            <article class="card-projeto">
+                <div class="capa capa--laranja"><span class="capa-tag">Site</span><span class="capa-legenda">espaço para print / capa</span></div>
+                <div class="card-corpo">
+                    <ul class="tecnologias"><li class="etiqueta etiqueta--tec">HTML</li><li class="etiqueta etiqueta--tec">CSS</li><li class="etiqueta etiqueta--tec">JS</li></ul>
+                    <h2>Site de receitas da vó</h2>
+                    <p class="descricao-card">Catálogo de receitas de família com busca por ingrediente. Preciso de ajuda com o design.</p>
+                    <div class="autor"><span class="avatar" aria-hidden="true">RT</span>Rafael T. <span class="tempo">· há 3 dias</span></div>
+                    <footer class="card-rodape"><span class="status status--verde">Procurando 1 pessoa</span><a class="botao botao-primario botao-pequeno" href="pagina-projeto.html">Quero ajudar</a></footer>
+                </div>
+            </article>
+            <article class="card-projeto">
+                <div class="capa capa--verde"><span class="capa-tag">App</span><span class="capa-legenda">espaço para print / capa</span></div>
+                <div class="card-corpo">
+                    <ul class="tecnologias"><li class="etiqueta etiqueta--tec">React</li><li class="etiqueta etiqueta--tec">Firebase</li></ul>
+                    <h2>Lista de tarefas com metas</h2>
+                    <p class="descricao-card">App simples para organizar estudos por dia, com lembretes e progresso semanal.</p>
+                    <div class="autor"><span class="avatar" aria-hidden="true">JM</span>Júlia M. <span class="tempo">· há 5 dias</span></div>
+                    <footer class="card-rodape"><span class="status status--azul">Em andamento</span><a class="botao botao-secundario botao-pequeno" href="pagina-projeto.html">Ver projeto</a></footer>
+                </div>
+            </article>
+            <article class="card-projeto">
+                <div class="capa capa--roxo"><span class="capa-tag">Bot</span><span class="capa-legenda">espaço para print / capa</span></div>
+                <div class="card-corpo">
+                    <ul class="tecnologias"><li class="etiqueta etiqueta--tec">Python</li><li class="etiqueta etiqueta--tec">Discord API</li></ul>
+                    <h2>Bot de dúvidas no Discord</h2>
+                    <p class="descricao-card">Bot que responde perguntas básicas de programação para quem está começando.</p>
+                    <div class="autor"><span class="avatar" aria-hidden="true">LP</span>Lucas P. <span class="tempo">· há 1 semana</span></div>
+                    <footer class="card-rodape"><span class="status status--verde">Procurando 3 pessoas</span><a class="botao botao-primario botao-pequeno" href="pagina-projeto.html">Quero ajudar</a></footer>
+                </div>
+            </article>
+            <article class="card-projeto">
+                <div class="capa capa--azul"><span class="capa-tag">Site</span><span class="capa-legenda">espaço para print / capa</span></div>
+                <div class="card-corpo">
+                    <ul class="tecnologias"><li class="etiqueta etiqueta--tec">HTML</li><li class="etiqueta etiqueta--tec">JS</li></ul>
+                    <h2>Calculadora de notas</h2>
+                    <p class="descricao-card">Calcula quanto falta para passar de ano. Projeto da faculdade, já está no ar.</p>
+                    <div class="autor"><span class="avatar" aria-hidden="true">BA</span>Beatriz A. <span class="tempo">· há 2 semanas</span></div>
+                    <footer class="card-rodape"><span class="status status--cinza">Concluído</span><a class="botao botao-secundario botao-pequeno" href="pagina-projeto.html">Ver projeto</a></footer>
+                </div>
+            </article>
+            <article class="card-projeto">
+                <div class="capa capa--rosa"><span class="capa-tag">Jogo</span><span class="capa-legenda">espaço para print / capa</span></div>
+                <div class="card-corpo">
+                    <ul class="tecnologias"><li class="etiqueta etiqueta--tec">JavaScript</li><li class="etiqueta etiqueta--tec">Node</li></ul>
+                    <h2>Quiz de lógica de programação</h2>
+                    <p class="descricao-card">Perguntas rápidas com níveis de dificuldade. Quero adicionar ranking entre amigos.</p>
+                    <div class="autor"><span class="avatar" aria-hidden="true">AC</span>Ana C. <span class="tempo">· há 2 semanas</span></div>
+                    <footer class="card-rodape"><span class="status status--verde">Procurando 1 pessoa</span><a class="botao botao-primario botao-pequeno" href="pagina-projeto.html">Quero ajudar</a></footer>
+                </div>
+            </article>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

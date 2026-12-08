@@ -1,0 +1,370 @@
+/* =====================================================================
+   TrilhaCode - perfil-configuracao.css
+   Feito em cima do HTML da Mar, mantendo os nomes de classe dela.
+   Ordem: 1) reset  2) layout  3) barra lateral  4) conteúdo  5) cartões
+          6) campos e botões  7) caixa rosa + interruptor  8) acessibilidade
+   ===================================================================== */
+
+/* ---------- 1) RESET ---------- */
+* {
+  box-sizing: border-box;  /* width/height já incluem padding e borda */
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  color: #111827;
+}
+
+/* ---------- 2) LAYOUT: barra lateral + conteúdo lado a lado ---------- */
+.layout {
+  display: flex;
+  min-height: 100vh;         /* no mínimo a altura da janela (vh = 1% da altura) */
+}
+
+/* ---------- 3) BARRA LATERAL ---------- */
+.sidebar {
+  width: 240px;
+  flex-shrink: 0;            /* não deixa a barra encolher */
+  background: #FFFFFF;
+  padding: 28px 16px;
+  display: flex;
+  flex-direction: column;    /* itens empilhados */
+  gap: 2px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 17px;
+  font-weight: 700;
+  padding: 0 12px 22px;
+}
+
+.logo-icone {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: #4F46E5;
+  flex-shrink: 0;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.menu-titulo {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1px;       /* espaço entre as letras */
+  color: #6B7280;
+  padding: 14px 12px 6px;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  color: #374151;
+  text-decoration: none;     /* tira o sublinhado do link */
+}
+
+/* ::before cria um enfeite ANTES do texto sem mexer no HTML: aqui, a bolinha */
+.menu-item::before {
+  content: "";               /* obrigatório para o ::before existir */
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;        /* 50% = círculo */
+  background: #9CA3AF;
+}
+
+.menu-item:hover {
+  background: #F3F4F6;
+}
+
+.menu-item.ativo {           /* sem espaço = elemento com as DUAS classes */
+  background: #EEF0FF;
+  color: #4F46E5;
+  font-weight: 500;
+}
+
+.menu-item.ativo::before {
+  background: #4F46E5;
+}
+
+.menu-item--rosa::before {
+  background: #EC4899;       /* bolinha rosa da Mulheres na Tech */
+}
+
+.rodape-menu {
+  margin-top: auto;          /* empurra "Configurações" para o fim da barra */
+}
+
+/* ---------- 4) ÁREA DE CONTEÚDO ---------- */
+.conteudo {
+  flex: 1;                   /* ocupa todo o espaço que sobrar ao lado da barra */
+  padding: 40px;
+  background: #8197F9;
+  display: flex;
+  flex-direction: column;    /* os cartões ficam empilhados... */
+  gap: 20px;                 /* ...com 20px entre eles (não precisa de margin em cada um) */
+}
+
+.topo {
+  margin-bottom: 8px;        /* 20px do gap + 8px = 28px de espaço até o primeiro cartão */
+}
+
+.topo h1 {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.subtitulo {
+  margin-top: 6px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* ---------- 5) OS CARTÕES BRANCOS ----------
+   Os 3 cartões têm o mesmo visual, então agrupamos os seletores com vírgula:
+   escreve uma vez e vale para todos. */
+.dados-pessoais,
+.preferencia-estudo,
+.zona-risco {
+  background: #FFFFFF;
+  border-radius: 16px;
+  padding: 28px;             /* espaço de DENTRO do cartão */
+  max-width: 860px;          /* nunca passa de 860px de largura */
+}
+
+/* Títulos dos cartões */
+.cabecalho-perfil h2,
+.preferencia-estudo h2,
+.zona-risco h2 {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.descricao {
+  margin: 4px 0 18px;        /* cima 4px, lados 0, baixo 18px */
+  font-size: 13px;
+  color: #4B5563;
+}
+
+/* ----- Cartão 1: cabeçalho com avatar ----- */
+.cabecalho-perfil {
+  display: grid;
+  grid-template-columns: auto 1fr;  /* 1ª coluna: só o tamanho do avatar | 2ª: o resto */
+  column-gap: 18px;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.avatar {
+  grid-row: 1 / 3;           /* o avatar ocupa as DUAS linhas (fica ao lado do título e do botão) */
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #C7CCFA;
+  color: #4338CA;
+  font-size: 20px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;       /* centraliza a letra na vertical... */
+  justify-content: center;   /* ...e na horizontal */
+}
+
+.cabecalho-perfil h2 {
+  align-self: end;           /* o título encosta no fim da 1ª linha, perto do botão */
+  margin-bottom: 6px;
+}
+
+.alterar-foto {
+  justify-self: start;       /* o botão não estica: fica do tamanho do texto, à esquerda */
+  align-self: start;
+  padding: 6px 12px;
+  font-family: inherit;      /* botões não herdam a fonte sozinhos */
+  font-size: 12px;
+  font-weight: 600;
+  color: #111827;
+  background: #FFFFFF;
+  border: 1px solid #D1D5DB;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* ---------- 6) CAMPOS (rótulo + caixa) E BOTÕES ---------- */
+.form-dados-pessoais,
+.form-preferencia {
+  display: grid;
+  grid-template-columns: 1fr 1fr;  /* 2 colunas iguais (fr = fração do espaço livre) */
+  gap: 18px;
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;    /* rótulo em cima, caixa embaixo */
+  gap: 8px;
+}
+
+.campo label {
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* input e select compartilham o mesmo visual */
+.campo input,
+.campo select {
+  height: 42px;
+  padding: 0 14px;
+  border: 1px solid #D1D5DB;
+  border-radius: 10px;
+  background: #FFFFFF;
+  font-family: inherit;
+  font-size: 14px;
+  color: #111827;
+}
+
+.btn-salvar {
+  grid-column: 1 / -1;       /* da 1ª à última linha de coluna = atravessa as 2 colunas */
+  justify-self: end;         /* e se encosta na direita */
+  margin-top: 2px;
+  padding: 13px 20px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  color: #FFFFFF;
+  background: #4F46E5;
+  border: 0;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.btn-salvar:hover {
+  background: #4338CA;       /* escurece um pouco ao passar o mouse */
+}
+
+/* ---------- 7) CAIXA ROSA DA COMUNIDADE + INTERRUPTOR ---------- */
+.mulheres-tech {
+  grid-column: 1 / -1;       /* ocupa as 2 colunas do form */
+  display: grid;
+  grid-template-columns: 1fr auto;   /* textos pegam o que sobra | interruptor só o necessário */
+  column-gap: 16px;
+  align-items: center;
+  padding: 16px;
+  background: #FDF2F8;
+  border: 1px solid #FBCFE8;
+  border-radius: 12px;
+}
+
+.comunidade-titulo {
+  grid-column: 1;            /* título na coluna 1 */
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.comunidade-texto {
+  grid-column: 1;            /* descrição na coluna 1, na linha de baixo */
+  margin-top: 2px;
+  font-size: 12px;
+  color: #4B5563;
+}
+
+.mulheres-tech .interruptor {
+  grid-column: 2;            /* interruptor na coluna 2... */
+  grid-row: 1 / 3;           /* ...ocupando as duas linhas, centralizado ao lado dos textos */
+}
+
+/* Interruptor: o <input type="checkbox"> real fica invisível POR CIMA do desenho */
+.interruptor {
+  position: relative;        /* ponto de referência para os filhos com position: absolute */
+  display: inline-block;
+  width: 44px;
+  height: 24px;
+}
+
+.interruptor input {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;                /* invisível, mas ainda clicável e acessível */
+  cursor: pointer;
+}
+
+.interruptor-trilho {        /* o fundo (cinza quando desligado) */
+  position: absolute;
+  inset: 0;                  /* cola nos 4 lados: cima, direita, baixo, esquerda */
+  background: #D1D5DB;
+  border-radius: 12px;
+  transition: background 0.2s;
+}
+
+.interruptor-trilho::before {  /* a bolinha branca */
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 18px;
+  height: 18px;
+  background: #FFFFFF;
+  border-radius: 50%;
+  transition: transform 0.2s;
+}
+
+/* "+" = irmão logo depois. Quando a caixinha está marcada (:checked): */
+.interruptor input:checked + .interruptor-trilho {
+  background: #4F46E5;
+}
+
+.interruptor input:checked + .interruptor-trilho::before {
+  transform: translateX(20px);   /* a bolinha anda 20px para a direita */
+}
+
+/* ----- Cartão 3: Zona de risco ----- */
+.zona-risco {
+  border: 1px solid #FCA5A5;
+}
+
+.zona-risco h2 {
+  color: #B91C1C;
+}
+
+.zona-risco p {
+  margin: 4px 0 16px;
+  font-size: 13px;
+  color: #4B5563;
+}
+
+.btn-excluir {
+  padding: 12px 20px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  color: #B91C1C;
+  background: #FFFFFF;
+  border: 1px solid #FCA5A5;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* ---------- 8) ACESSIBILIDADE: contorno ao navegar pelo teclado (Tab) ---------- */
+a:focus-visible,
+button:focus-visible,
+select:focus-visible,
+input:focus-visible {
+  outline: 3px solid #111827;
+  outline-offset: 2px;
+}
+
+.interruptor input:focus-visible + .interruptor-trilho {
+  outline: 3px solid #111827;
+  outline-offset: 2px;
+}

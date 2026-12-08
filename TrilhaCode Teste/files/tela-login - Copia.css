@@ -1,0 +1,144 @@
+
+/* a cor do fundo do site */
+body {
+  background-color:  #8197F9;
+  font-family: "Inter", sans-serif;
+  padding: 24px;
+
+  min-height: 100vh;   /* NOVO: altura mínima = altura da janela inteira */
+  display: flex;       /* NOVO: o body vira um container flex */
+  flex-direction: column;    /* NOVO: header em cima, main embaixo (empilhados) */
+}
+
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.texto-esquerdo{
+    max-width: 480px;
+    color:  #111827; 
+}
+
+.texto-esquerdo h1 {
+  font-size: 36px;
+  text-align: left;
+  margin-bottom: 12px;
+}
+
+.texto-esquerdo p {
+  font-size: 16px;
+  line-height: 1.5;
+  /* color: #4B5563; */
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 14px;
+}
+
+.campo label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+/* é a caixinha do dialogo */
+.campo input {
+  height: 42px;
+  padding: 0 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+}
+
+.campo input,
+.btn-entrar {
+  font-family: inherit;
+}
+
+.btn-entrar {
+  width: 100%;
+  padding: 12px;
+  background-color: #4F46E5;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;   /* mãozinha ao passar o mouse */
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.btn-entrar:hover {
+  background-color: #4338ca; /* escurece um pouco ao passar o mouse */ 
+}
+
+/* Coloca o lado esquerdo e o lado direito lado a lado */
+main {
+ width: 100%;   /* ocupa toda a largura disponível */
+  max-width: 1100px;  /* ...mas nunca passa de 1100px */
+  margin: 0 auto;
+  flex: 1;             /*cresce e ocupa a altura que sobrar - isso que deixa é no meio, horizontal*/
+  display: flex;
+  align-items: center;       /* Alinha no meio na vertical */
+  justify-content: space-between; /* Joga um para cada canto */
+  gap: 48px;   
+  
+  /* Espaço entre o texto e a caixa de login */
+}
+
+
+
+/* Caixa branca da direita - caixa login */
+main > div:last-child {
+  width: 100%;
+  max-width: 380px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding: 32px 28px;
+}
+
+.caixa-login {
+  width: 100%;
+  max-width: 380px;
+  background-color:  #ffffff ;
+  border-radius: 20px;
+  padding: 32px 28px;
+}
+
+.caixa-login h2 {
+  font-size: 28px;
+  margin-bottom: 6px;
+}
+
+.subtitulo {
+  font-size: 14px;
+  color:  #4B5563;           /* aqui o cinza funciona, porque o fundo é branco */
+  margin-bottom: 20px;
+}
+
+.acoes-extras {
+  text-align: center;
+  margin-bottom: 16px;
+  font-size: 13px;
+}
+
+.link-roxo {
+  color: #4338ca;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* cria uma linha divisoria na caixa de login */
+.linha-divisor {
+  border: none;
+  border-top: 1px solid #e5e7eb;
+  margin: 20px 0 14px;
+}
+
+.rodape-card {
+  text-align: center;
+  font-size: 14px;
+}

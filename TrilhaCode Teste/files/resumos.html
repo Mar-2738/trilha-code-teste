@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resumos e mapas mentais - TrilhaCode</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="base.css">
+    <link rel="stylesheet" href="painel-ferramenta.css">
+    <link rel="stylesheet" href="resumos.css">
+</head>
+<body>
+    <div class="layout">
+        <!-- barra lateral: é igual em todas as telas, só muda onde fica o "ativo" -->
+        <aside class="sidebar">
+            <div class="logo"><span class="logo-icone"></span>TrilhaCode</div>
+            <nav class="menu" aria-label="Menu principal">
+                <p class="menu-titulo">ESTUDAR</p>
+                <a class="menu-item" href="inicio.html">Início</a>
+                <a class="menu-item ativo" href="ferramentas.html" aria-current="page">Ferramentas</a>
+                <a class="menu-item" href="minha-trilha.html">Minha trilha</a>
+                <a class="menu-item" href="meus-materiais.html">Meus materiais</a>
+                <p class="menu-titulo">COMUNIDADE</p>
+                <a class="menu-item" href="mural-projetos.html">Mural de projetos</a>
+                <a class="menu-item" href="comunidade.html">Comunidade</a>
+                <a class="menu-item menu-item--rosa" href="mulheres-na-tech.html">Mulheres na Tech</a>
+                <a class="menu-item" href="recomendacoes.html">Recomendações</a>
+            </nav>
+            <a class="menu-item rodape-menu" href="perfil-configuracao.html">Configurações</a>
+        </aside>
+
+        <main class="conteudo">
+            <a class="link-voltar" href="ferramentas.html">← Ferramentas</a>
+            <header class="topo">
+                <div>
+                    <h1>Resumos e mapas mentais</h1>
+                    <p class="subtitulo">Condense o conteúdo da apostila em resumos e mapas para revisar rápido.</p>
+                </div>
+            </header>
+
+            <div class="ferramenta">
+                <!-- painel da esquerda: eu escolho o material e as opções; o botão gera o resultado -->
+                <form action="#" method="post" class="cartao painel-material">
+                    <div>
+                        <h2>Material de estudo</h2>
+                        <p class="descricao sem-margem">Escolha um dos seus materiais.</p>
+                    </div>
+                    <fieldset>
+                        <legend class="so-leitor">Materiais</legend>
+                        <div class="materiais">
+                            <input type="radio" id="material-0" name="material" value="Lógica de Programação.pdf" checked>
+                            <label class="material" for="material-0"><strong>Lógica de Programação.pdf</strong><small>PDF · 48 páginas</small></label>
+                            <input type="radio" id="material-1" name="material" value="Introdução ao Java.pdf">
+                            <label class="material" for="material-1"><strong>Introdução ao Java.pdf</strong><small>PDF · 62 páginas</small></label>
+                            <input type="radio" id="material-2" name="material" value="Banco de Dados MySQL.pptx">
+                            <label class="material" for="material-2"><strong>Banco de Dados MySQL.pptx</strong><small>Slides · 35 slides</small></label>
+                        </div>
+                    </fieldset>
+                    <a class="link-enviar" href="meus-materiais.html">+ Enviar novo material</a>
+                    <fieldset>
+                        <legend>Formato</legend>
+                        <div class="opcoes">
+                            <input type="radio" id="formato-0" name="formato" value="Resumo curto" checked>
+                            <label for="formato-0">Resumo curto</label>
+                            <input type="radio" id="formato-1" name="formato" value="Resumo detalhado">
+                            <label for="formato-1">Resumo detalhado</label>
+                            <input type="radio" id="formato-2" name="formato" value="Mapa mental">
+                            <label for="formato-2">Mapa mental</label>
+                        </div>
+                    </fieldset>
+                    <button class="botao botao-primario botao-largo" type="submit">Gerar resumo</button>
+                </form>
+
+                <div class="painel-resultado resultados">
+                    <section class="cartao" aria-labelledby="titulo-resumo">
+                        <header class="cabecalho-resultado">
+                            <div><span class="etiqueta etiqueta--tec">Resumo curto</span><h2 id="titulo-resumo">Estruturas de repetição</h2></div>
+                            <div class="acoes-resumo"><button class="botao botao-secundario botao-pequeno" type="button">Copiar</button><button class="botao botao-secundario botao-pequeno" type="button">Baixar</button></div>
+                        </header>
+                        <ul class="lista-resumo">
+                            <li>Repetições executam um bloco de código várias vezes.</li>
+                            <li>O <strong>for</strong> é usado quando o número de repetições é conhecido.</li>
+                            <li>O <strong>while</strong> depende de uma condição verdadeira.</li>
+                            <li>Cuidado com laços infinitos: a condição precisa mudar.</li>
+                        </ul>
+                    </section>
+
+                    <section class="cartao" aria-labelledby="titulo-mapa">
+                        <h2 id="titulo-mapa">Mapa mental</h2>
+                        <p class="descricao">Visão geral do tema em um só olhar.</p>
+                        <div class="mapa">
+                            <p class="no-central">Repetição</p>
+                            <ul class="ramos">
+                                <li class="ramo"><h3>for</h3><p>Número de vezes conhecido</p><p>Usa um contador (i)</p></li>
+                                <li class="ramo"><h3>while</h3><p>Depende de uma condição</p><p>Atenção ao laço infinito</p></li>
+                                <li class="ramo"><h3>do-while</h3><p>Executa ao menos uma vez</p><p>Condição no final</p></li>
+                            </ul>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

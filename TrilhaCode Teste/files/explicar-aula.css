@@ -1,0 +1,32 @@
+/* explicar-aula.css - só o que é exclusivo desta tela (o chat) */
+
+.chat { display: flex; flex-direction: column; gap: 18px; padding: 24px 28px; }
+.chat-topo { display: flex; justify-content: space-between; align-items: center; padding-bottom: 16px; border-bottom: 1px solid #E5E7EB; }
+.chat-etiqueta { font-size: 10px; font-weight: 600; letter-spacing: 1px; color: #6B7280; }
+.chat-topo h2 { font-size: 15px; font-weight: 600; margin-top: 2px; }
+
+.mensagens { display: flex; flex-direction: column; gap: 18px; }
+.mensagem { display: flex; gap: 12px; }
+.mensagem p, .mensagem li { font-size: 14px; line-height: 1.55; }
+.mensagem ul { padding-left: 20px; margin: 8px 0; }
+
+/* mensagem da pessoa: alinhada à direita, balão roxo */
+.mensagem--pessoa { justify-content: flex-end; }
+.mensagem--pessoa p { max-width: 440px; background: #4F46E5; color: #FFFFFF; border-radius: 16px; padding: 12px 18px; }
+
+/* mensagem da IA: avatar + balão cinza */
+.mensagem--ia { max-width: 90%; }
+.mensagem--ia .avatar { width: 32px; height: 32px; }
+.balao { background: #F3F4F6; border-radius: 16px; padding: 16px 20px; }
+.balao p + p, .balao pre, .balao pre + p { margin-top: 10px; }
+
+/* bloco de código: fundo escuro e fonte de código (monospace) */
+pre { background: #111827; color: #E5E7EB; border-radius: 10px; padding: 14px 18px; overflow-x: auto; }
+code { font-family: "Roboto Mono", monospace; font-size: 13px; line-height: 1.6; }
+
+.sugestoes { display: flex; gap: 10px; flex-wrap: wrap; }
+.chip--sugestao { color: #4F46E5; font-weight: 600; font-size: 12px; border-color: #C7D2FE; }
+
+.envio { display: flex; gap: 12px; align-items: center; }
+.envio input { flex: 1; height: 48px; padding: 0 20px; border: 0; border-radius: 999px; background: #F3F4F6; font-family: inherit; font-size: 14px; }
+.envio .botao { border-radius: 999px; }

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro - TrilhaCode</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="cadastro.css">
+</head>
+<body>
+    <!-- esta tela segue o mesmo modelo da minha tela de login: texto à esquerda e caixa branca à direita -->
+    <header>
+        <a class="logo" href="#"><span class="logo-icone"></span>TrilhaCode</a>
+    </header>
+
+    <main>
+        <div class="texto-esquerdo">
+            <h1>Estude programação do seu jeito.</h1>
+            <p>Crie sua conta grátis e tenha IA para explicar suas aulas, trilhas por nível e uma comunidade para evoluir junto.</p>
+        </div>
+
+        <div class="caixa-login">
+            <p class="passo">PASSO 1 DE 2</p>
+            <div class="barra" role="progressbar" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso do cadastro"><span class="barra-preenchida"></span></div>
+
+            <h2>Crie sua conta</h2>
+            <p class="subtitulo">É grátis e leva menos de 2 minutos.</p>
+
+            <form action="#" method="post" class="login-form">
+                <div class="campo">
+                    <label for="nome">Nome completo</label>
+                    <input type="text" name="nome" id="nome" placeholder="Como você quer ser chamado(a)?" required>
+                </div>
+                <div class="campo">
+                    <label for="email">E-mail</label>
+                    <input type="email" name="email" id="email" placeholder="voce@email.com" required>
+                </div>
+                <div class="campo">
+                    <label for="senha">Senha</label>
+                    <input type="password" name="senha" id="senha" placeholder="Mínimo de 8 caracteres" minlength="8" required>
+                    <small class="dica">Use letras e números para uma senha mais segura.</small>
+                </div>
+
+                <button type="submit" class="btn-entrar">Criar conta e continuar</button>
+            </form>
+
+            <p class="aviso">O TrilhaCode é voltado a pessoas com 18 anos ou mais.</p>
+            <hr class="linha-divisor" />
+            <p class="rodape-card">Já tem conta? <a href="tela-login.html" class="link-roxo">Entrar</a></p>
+        </div>
+    </main>
+</body>
+</html>

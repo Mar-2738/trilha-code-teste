@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ferramentas - TrilhaCode</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="base.css">
+    <link rel="stylesheet" href="ferramentas.css">
+</head>
+<body>
+    <div class="layout">
+        <!-- barra lateral: é igual em todas as telas, só muda onde fica o "ativo" -->
+        <aside class="sidebar">
+            <div class="logo"><span class="logo-icone"></span>TrilhaCode</div>
+            <nav class="menu" aria-label="Menu principal">
+                <p class="menu-titulo">ESTUDAR</p>
+                <a class="menu-item" href="inicio.html">Início</a>
+                <a class="menu-item ativo" href="ferramentas.html" aria-current="page">Ferramentas</a>
+                <a class="menu-item" href="minha-trilha.html">Minha trilha</a>
+                <a class="menu-item" href="meus-materiais.html">Meus materiais</a>
+                <p class="menu-titulo">COMUNIDADE</p>
+                <a class="menu-item" href="mural-projetos.html">Mural de projetos</a>
+                <a class="menu-item" href="comunidade.html">Comunidade</a>
+                <a class="menu-item menu-item--rosa" href="mulheres-na-tech.html">Mulheres na Tech</a>
+                <a class="menu-item" href="recomendacoes.html">Recomendações</a>
+            </nav>
+            <a class="menu-item rodape-menu" href="perfil-configuracao.html">Configurações</a>
+        </aside>
+
+        <main class="conteudo">
+            <header class="topo">
+                <div>
+                    <h1>Ferramentas</h1>
+                    <p class="subtitulo">Tudo o que você precisa para estudar programação, num só lugar.</p>
+                </div>
+                <div class="topo-acoes">
+                    <form action="#" role="search"><input class="busca" type="search" name="busca" placeholder="Buscar ferramentas..." aria-label="Buscar ferramentas"></form>
+                    <span class="avatar avatar--topo" aria-hidden="true"></span>
+                </div>
+            </header>
+
+            <div class="filtros">
+            <button class="chip chip--ativo" type="button">Todas</button>
+            <button class="chip" type="button">Entender a aula</button>
+            <button class="chip" type="button">Praticar</button>
+            <button class="chip" type="button">Criar conteúdo</button>
+            <button class="chip" type="button">Organizar</button>
+            </div>
+
+            <!-- tabindex="0" deixa essa área rolável com o teclado (setas).
+                 A grade preenche de cima para baixo (coluna por coluna), então a ordem no HTML é:
+                 coluna 1 = Explicar + Atividades, coluna 2 = Vídeo + Trilha, coluna 3 = Resumos + Quiz -->
+            <section class="grade-ferramentas" aria-label="Lista de ferramentas" tabindex="0">
+                <article class="card-ferramenta">
+                    <div class="capa capa--lilas"><span class="capa-tag">IA</span></div>
+                    <div class="card-corpo">
+                        <h2>Explicar aula com IA</h2>
+                        <p class="descricao-card">Envie a apostila do professor e receba explicações claras, com exemplos simples.</p>
+                        <a class="botao botao-primario botao-pequeno" href="explicar-aula.html">Abrir ferramenta</a>
+                    </div>
+                </article>
+                <article class="card-ferramenta">
+                    <div class="capa capa--verde"><span class="capa-tag">Prática</span></div>
+                    <div class="card-corpo">
+                        <h2>Atividades e desafios</h2>
+                        <p class="descricao-card">Exercícios gerados a partir do seu material, do básico ao avançado.</p>
+                        <a class="botao botao-primario botao-pequeno" href="atividades.html">Abrir ferramenta</a>
+                    </div>
+                </article>
+                <article class="card-ferramenta">
+                    <div class="capa capa--laranja"><span class="capa-tag">Vídeo</span></div>
+                    <div class="card-corpo">
+                        <h2>Vídeo a partir de texto</h2>
+                        <p class="descricao-card">Transforme resumos e apostilas em vídeos explicativos curtos.</p>
+                        <a class="botao botao-primario botao-pequeno" href="video.html">Abrir ferramenta</a>
+                    </div>
+                </article>
+                <article class="card-ferramenta">
+                    <div class="capa capa--roxo"><span class="capa-tag">Trilha</span></div>
+                    <div class="card-corpo">
+                        <h2>Trilha de aprendizado</h2>
+                        <p class="descricao-card">Monte com a IA um caminho por nível: iniciante, intermediário ou avançado.</p>
+                        <a class="botao botao-primario botao-pequeno" href="minha-trilha.html">Abrir ferramenta</a>
+                    </div>
+                </article>
+                <article class="card-ferramenta">
+                    <div class="capa capa--verde-agua"><span class="capa-tag">Resumo</span></div>
+                    <div class="card-corpo">
+                        <h2>Resumos e mapas mentais</h2>
+                        <p class="descricao-card">Condense o conteúdo da apostila em resumos e mapas para revisar.</p>
+                        <a class="botao botao-primario botao-pequeno" href="resumos.html">Abrir ferramenta</a>
+                    </div>
+                </article>
+                <article class="card-ferramenta">
+                    <div class="capa capa--rosa"><span class="capa-tag">Revisão</span></div>
+                    <div class="card-corpo">
+                        <h2>Quiz e flashcards</h2>
+                        <p class="descricao-card">Teste o que aprendeu e fixe o conteúdo com revisão espaçada.</p>
+                        <a class="botao botao-primario botao-pequeno" href="quiz.html">Abrir ferramenta</a>
+                    </div>
+                </article>
+
+                <!-- LEMBRETE: aqui entra o card "Transcrever aula" (copie um card acima e troque o texto):
+                <article class="card-ferramenta">
+                    <div class="capa capa--azul"><span class="capa-tag">Áudio</span></div>
+                    <div class="card-corpo">
+                        <h2>Transcrever aula</h2>
+                        <p class="descricao-card">Transforme o áudio da aula em texto para resumir e estudar.</p>
+                        <a class="botao botao-primario botao-pequeno" href="transcrever-aula.html">Abrir ferramenta</a>
+                    </div>
+                </article>
+                -->
+            </section>
+            <p class="dica-rolagem">Deslize para o lado para ver mais ferramentas →</p>
+        </main>
+    </div>
+</body>
+</html>

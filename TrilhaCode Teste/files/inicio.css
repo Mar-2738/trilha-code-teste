@@ -1,0 +1,19 @@
+/* inicio.css - só o que é exclusivo desta tela */
+
+/* dois cartões de destaque: o da esquerda é 1,4 vez maior que o da direita (1.4fr 1fr) */
+.destaques { display: grid; grid-template-columns: 1.4fr 1fr; gap: 20px; }
+.destaques h2 { margin-top: 14px; }
+.destaques .barra { margin-top: 4px; }
+.linha-acao { display: flex; justify-content: space-between; align-items: center; margin-top: 16px; }
+.linha-acao p { font-size: 13px; color: #4B5563; }
+
+/* títulos de seção ficam direto no fundo lilás, por isso o texto escuro */
+.titulo-secao { margin: 36px 0 16px; font-size: 20px; font-weight: 700; }
+.secao-topo { display: flex; justify-content: space-between; align-items: baseline; }
+.link-secao { font-size: 13px; font-weight: 600; color: #111827; text-decoration: none; }
+
+.grade-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.card-ferramenta h3, .card-projeto h3 { font-size: 15px; font-weight: 700; }
+.card-ferramenta .card-corpo { gap: 14px; }
+.mini-tag { font-size: 11px; font-weight: 500; color: #4338CA; }
+.card-projeto .status { align-self: flex-start; }

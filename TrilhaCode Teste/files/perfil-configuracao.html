@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil de Configurações</title>
+</head>
+
+
+
+<body>
+
+    <header>
+        <h1>Perfil de Configurações</h1>
+        <p>Atualize seus dados e ajuste como o TrilhaCode estuda com você</p>
+    </header>
+    
+   
+        <div class="layout">    <!-- layout é a caixa mão: coloca a barra lateral e o conteudo lado a lado
+
+
+             <!-- ========== BARRA LATERAL (igual em todas as telas) ========== -->
+            <aside class="sidebar">
+                 <!-- <aside> = conteúdo ao lado do principal (aqui, o menu). -->
+
+                <div class="logo">
+                    <span class="logo-icone"> <!-- quadradinho roxo (só visual, o CSS pinta) -->
+                    </span>
+                    TrilhaCode
+                </div>
+
+                <nav class="menu" aria-label="Menu principal">
+                    <!-- <nav> = bloco de links de navegação. aria-label dá um nome ao menu para leitores de tela. -->
+                    
+                        <p class="menu-titulo">ESTUDAR</p>
+                        <a class="menu-item" href="#">Início</a>
+                        <a class="menu-item" href="#">Ferramentas</a>
+                        <a class="menu-item" href="#">Minha trilha</a>
+                        
+                        <!-- "ativo" marca a página em que a pessoa está. Em cada tela, mude só ONDE ele fica. -->
+                        <a class="menu-item ativo" href="#" aria-current="page">Meus materiais</a>
+
+                        <p class="menu-titulo">COMUNIDADE</p>
+                        <a class="menu-item" href="#">Mural de projetos</a>
+                        <a class="menu-item" href="#">Comunidade</a>
+                        <a class="menu-item menu-item--rosa" href="#">Mulheres na Tech</a>
+                        <a class="menu-item" href="#">Recomendações</a>
+                </nav>
+
+                <a class="menu-item rodape-menu" href="#">Configurações</a>
+            </aside>
+
+            <main class="conteudo">
+
+                <!-- aqui = cabeçalho desta tela (título + botão). -->
+                <header class="topo"> 
+
+                    <div>
+                        <!-- h1 = título principal. -->
+                        <h1>Perfil e Configurações</h1>
+                        <p class="subtitulo">Atualize seus dados e ajuste como o TrilhaCode estuda com você</p>
+                    </div>
+                </header>
+
+                <section class="dados-pessoais">
+                    <p>Dados pessoais</p>
+                    <form action="#" class="form-dados-pessoais">
+                        <label for="nome">Nome completo</label>
+                        <input id="nome" name="nome" type="text">
+
+                        <label for="email">E-mail</label>
+                        <input id="email" name="email" type="text">
+
+                        <button class="alterar-foto" type="">Alterar foto</button>
+                    </form>
+                    
+                </section>
+
+
+                <section class="preferencia-estudo">
+                    <h2>Preferências de estudo</h2>
+                    <p class="descricao">Isso personaliza as suas trilhas e as respostas da IA.</p>
+
+                    <form action="#" class="form-preferencia">
+
+                        <div class="campo">
+                            <label for="como-estuda">Como você estuda hoje?</label>
+                            <select name="como-estuda" id="como-estuda">
+                                <option value="faculdade">Faculdade ou curso</option>
+                                <option value="sozinho">Estudo sozinho(a)</option>
+                            </select>
+                        </div>
+
+                        <div class="campo">
+                            <label for="nivel">Seu nível</label>
+                            <select name="nivel" id="nivel">
+                                <option value="iniciante">Iniciante</option>
+                                <option value="intermediario">Intermediário</option>
+                                <option value="avancado">Avançado</option>
+                            </select>
+                        </div>
+                    </form>
+                </section>
+
+                <section class="mulheres-tech" aria-labelledby="titulo-comunidade">
+                   <div>
+                        <h3 class="comunidade-titulo" id="titulo-comunidade">Comunidade Mulheres na Tech</h3>
+                        <p class="comunidade-texto" id="texto-comunidade">Um espaço de apoio e incentivo. Opcional.</p>
+                    </div>
+
+                    <form action="#" class="mulheres-tech"></form>
+                    <label class="interruptor">
+                        <input type="checkbox" name="comunidade" aria-label="Participar da comunidade Mulheres na Tech">
+                        <span class="interruptor-trilho"></span>
+                    </label>
+                </section>
+
+            </main>
+
+        </div>
+
+
+
+
+    
+</body>
+</html>

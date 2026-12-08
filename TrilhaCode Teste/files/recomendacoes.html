@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recomendações gratuitas - TrilhaCode</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- primeiro o base.css (o que se repete), depois o css da tela (que pode sobrescrever o base) -->
+    <link rel="stylesheet" href="base.css">
+    <link rel="stylesheet" href="recomendacoes.css">
+</head>
+<body>
+    <!-- .layout é a caixa mãe: barra lateral e conteúdo lado a lado -->
+    <div class="layout">
+        <!-- barra lateral: é igual em todas as telas, só muda onde fica o "ativo" -->
+        <aside class="sidebar">
+            <div class="logo"><span class="logo-icone"></span>TrilhaCode</div>
+            <nav class="menu" aria-label="Menu principal">
+                <p class="menu-titulo">ESTUDAR</p>
+                <a class="menu-item" href="inicio.html">Início</a>
+                <a class="menu-item" href="ferramentas.html">Ferramentas</a>
+                <a class="menu-item" href="minha-trilha.html">Minha trilha</a>
+                <a class="menu-item" href="meus-materiais.html">Meus materiais</a>
+                <p class="menu-titulo">COMUNIDADE</p>
+                <a class="menu-item" href="mural-projetos.html">Mural de projetos</a>
+                <a class="menu-item" href="comunidade.html">Comunidade</a>
+                <a class="menu-item menu-item--rosa" href="mulheres-na-tech.html">Mulheres na Tech</a>
+                <a class="menu-item ativo" href="recomendacoes.html" aria-current="page">Recomendações</a>
+            </nav>
+            <a class="menu-item rodape-menu" href="perfil-configuracao.html">Configurações</a>
+        </aside>
+
+        <main class="conteudo">
+            <header class="topo">
+                <div>
+                    <h1>Recomendações gratuitas</h1>
+                    <p class="subtitulo">Canais, sites e cursos gratuitos, filtrados por nível e assunto.</p>
+                </div>
+            </header>
+
+            <form action="#" class="filtros-rec">
+                <div class="campo">
+                    <label for="busca">Buscar</label>
+                    <input type="search" id="busca" name="busca" placeholder="Buscar recomendações...">
+                </div>
+                <div class="grupos">
+                    <fieldset>
+                        <legend>Nível</legend>
+                        <div class="opcoes">
+                            <input type="radio" id="nivel-0" name="nivel" value="Todos" checked>
+                            <label for="nivel-0">Todos</label>
+                            <input type="radio" id="nivel-1" name="nivel" value="Iniciante">
+                            <label for="nivel-1">Iniciante</label>
+                            <input type="radio" id="nivel-2" name="nivel" value="Intermediário">
+                            <label for="nivel-2">Intermediário</label>
+                            <input type="radio" id="nivel-3" name="nivel" value="Avançado">
+                            <label for="nivel-3">Avançado</label>
+                        </div>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Assunto</legend>
+                        <div class="opcoes">
+                            <input type="radio" id="assunto-0" name="assunto" value="Todos" checked>
+                            <label for="assunto-0">Todos</label>
+                            <input type="radio" id="assunto-1" name="assunto" value="HTML e CSS">
+                            <label for="assunto-1">HTML e CSS</label>
+                            <input type="radio" id="assunto-2" name="assunto" value="JavaScript">
+                            <label for="assunto-2">JavaScript</label>
+                            <input type="radio" id="assunto-3" name="assunto" value="Java">
+                            <label for="assunto-3">Java</label>
+                            <input type="radio" id="assunto-4" name="assunto" value="Banco de dados">
+                            <label for="assunto-4">Banco de dados</label>
+                            <input type="radio" id="assunto-5" name="assunto" value="Lógica">
+                            <label for="assunto-5">Lógica</label>
+                        </div>
+                    </fieldset>
+                </div>
+            </form>
+
+            <section class="grade-rec" aria-label="Recomendações">
+                <article class="card-projeto card-recomendacao">
+                    <div class="capa capa--lilas"><span class="capa-tag">YouTube</span></div>
+                    <div class="card-corpo">
+                        <h2>Lógica de programação do zero</h2>
+                        <p class="descricao-card">Aulas curtas sobre variáveis, condições e laços.</p>
+                        <p class="fonte">Fonte: [a definir]</p>
+                        <footer class="card-rodape"><span class="etiqueta etiqueta--tec">Iniciante</span><a class="botao botao-secundario botao-pequeno" href="#" target="_blank" rel="noopener noreferrer">Abrir recurso</a></footer>
+                    </div>
+                </article>
+                <article class="card-projeto card-recomendacao">
+                    <div class="capa capa--verde"><span class="capa-tag">Site</span></div>
+                    <div class="card-corpo">
+                        <h2>Guia de HTML e CSS</h2>
+                        <p class="descricao-card">Referência com exemplos para testar no navegador.</p>
+                        <p class="fonte">Fonte: [a definir]</p>
+                        <footer class="card-rodape"><span class="etiqueta etiqueta--tec">Iniciante</span><a class="botao botao-secundario botao-pequeno" href="#" target="_blank" rel="noopener noreferrer">Abrir recurso</a></footer>
+                    </div>
+                </article>
+                <article class="card-projeto card-recomendacao">
+                    <div class="capa capa--laranja"><span class="capa-tag">YouTube</span></div>
+                    <div class="card-corpo">
+                        <h2>JavaScript para iniciantes</h2>
+                        <p class="descricao-card">Primeiros passos, com exercícios para praticar.</p>
+                        <p class="fonte">Fonte: [a definir]</p>
+                        <footer class="card-rodape"><span class="etiqueta etiqueta--tec">Iniciante</span><a class="botao botao-secundario botao-pequeno" href="#" target="_blank" rel="noopener noreferrer">Abrir recurso</a></footer>
+                    </div>
+                </article>
+                <article class="card-projeto card-recomendacao">
+                    <div class="capa capa--rosa"><span class="capa-tag">Curso gratuito</span></div>
+                    <div class="card-corpo">
+                        <h2>Introdução à programação em Java</h2>
+                        <p class="descricao-card">Do primeiro programa à orientação a objetos.</p>
+                        <p class="fonte">Fonte: [a definir]</p>
+                        <footer class="card-rodape"><span class="etiqueta etiqueta--tec">Intermediário</span><a class="botao botao-secundario botao-pequeno" href="#" target="_blank" rel="noopener noreferrer">Abrir recurso</a></footer>
+                    </div>
+                </article>
+                <article class="card-projeto card-recomendacao">
+                    <div class="capa capa--lilas"><span class="capa-tag">Site</span></div>
+                    <div class="card-corpo">
+                        <h2>Praticando SQL e MySQL</h2>
+                        <p class="descricao-card">Exercícios para treinar tabelas e consultas.</p>
+                        <p class="fonte">Fonte: [a definir]</p>
+                        <footer class="card-rodape"><span class="etiqueta etiqueta--tec">Intermediário</span><a class="botao botao-secundario botao-pequeno" href="#" target="_blank" rel="noopener noreferrer">Abrir recurso</a></footer>
+                    </div>
+                </article>
+                <article class="card-projeto card-recomendacao">
+                    <div class="capa capa--verde"><span class="capa-tag">YouTube</span></div>
+                    <div class="card-corpo">
+                        <h2>Estruturas de dados explicadas</h2>
+                        <p class="descricao-card">Listas, pilhas e filas com exemplos visuais.</p>
+                        <p class="fonte">Fonte: [a definir]</p>
+                        <footer class="card-rodape"><span class="etiqueta etiqueta--tec">Avançado</span><a class="botao botao-secundario botao-pequeno" href="#" target="_blank" rel="noopener noreferrer">Abrir recurso</a></footer>
+                    </div>
+                </article>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

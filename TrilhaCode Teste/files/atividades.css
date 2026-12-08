@@ -1,0 +1,18 @@
+/* atividades.css - só o que é exclusivo desta tela */
+
+.lista-atividades { display: flex; flex-direction: column; gap: 14px; }
+.cabecalho-resultado h2 { margin: 0; }
+.atividade { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 16px 18px; border: 1px solid #E5E7EB; border-radius: 12px; }
+.atividade h3 { font-size: 15px; font-weight: 600; margin-top: 8px; }
+
+/* a atividade aberta vira uma coluna, com borda roxa e fundo claro */
+.atividade--aberta { flex-direction: column; align-items: stretch; gap: 0; padding: 20px; border: 2px solid #4F46E5; background: #F5F6FF; }
+/* dentro da coluna, a etiqueta esticava até a borda; align-self: flex-start faz ela ficar do tamanho do texto */
+.atividade--aberta .etiqueta { align-self: flex-start; }
+.atividade--aberta h3 { font-size: 17px; margin: 10px 0 6px; }
+.atividade--aberta p { font-size: 14px; line-height: 1.55; color: #374151; margin-bottom: 14px; }
+
+/* campo de resposta com cara de editor de código */
+.atividade textarea { width: 100%; padding: 14px; border: 0; border-radius: 10px; background: #111827; color: #E5E7EB; font-family: "Roboto Mono", monospace; font-size: 13px; line-height: 1.6; resize: vertical; }
+.atividade textarea::placeholder { color: #9CA3AF; }
+.acoes-atividade { display: flex; justify-content: space-between; margin-top: 14px; }

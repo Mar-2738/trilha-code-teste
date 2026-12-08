@@ -1,0 +1,11 @@
+/* recomendacoes.css - só o que é exclusivo desta tela */
+
+.filtros-rec { display: flex; flex-direction: column; gap: 16px; margin-bottom: 24px; }
+.filtros-rec .campo { max-width: 420px; }
+.grupos { display: flex; gap: 40px; flex-wrap: wrap; }   /* Nível e Assunto lado a lado, e descem se faltar espaço */
+
+.grade-rec { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+/* o card reaproveita o .card-projeto e a .capa do base.css; aqui só faço a capa ficar mais baixa e sem o círculo */
+.card-recomendacao .capa { height: 48px; }
+.card-recomendacao .capa::after { display: none; }
+.fonte { font-size: 12px; color: #6B7280; }

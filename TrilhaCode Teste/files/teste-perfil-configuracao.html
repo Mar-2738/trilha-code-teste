@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- MUDOU: título igual ao do h1 ("e" em vez de "de") -->
+    <title>Perfil e Configurações - TrilhaCode</title>
+
+    <!-- NOVO: o seu HTML ainda não estava ligado a nenhum CSS nem à fonte Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="teste-perfil-configuracao.css">
+</head>
+
+<body>
+
+    <!-- MUDOU: apaguei o <header> solto que ficava aqui. O título já existe dentro do <main>
+         (um h1 por página), e esse bloco aparecia duas vezes na tela. -->
+
+    <!-- layout é a caixa mãe: coloca a barra lateral e o conteúdo lado a lado -->
+    <div class="layout">
+
+        <!-- ========== BARRA LATERAL (igual em todas as telas) ========== -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <span class="logo-icone"></span> <!-- quadradinho roxo (só visual, o CSS pinta) -->
+                TrilhaCode
+            </div>
+
+            <nav class="menu" aria-label="Menu principal">
+                <p class="menu-titulo">ESTUDAR</p>
+                <a class="menu-item" href="#">Início</a>
+                <a class="menu-item" href="#">Ferramentas</a>
+                <a class="menu-item" href="#">Minha trilha</a>
+                <a class="menu-item" href="#">Meus materiais</a> <!-- MUDOU: tirei o "ativo" daqui -->
+
+                <p class="menu-titulo">COMUNIDADE</p>
+                <a class="menu-item" href="#">Mural de projetos</a>
+                <a class="menu-item" href="#">Comunidade</a>
+                <a class="menu-item menu-item--rosa" href="#">Mulheres na Tech</a>
+                <a class="menu-item" href="#">Recomendações</a>
+            </nav>
+
+            <!-- MUDOU: o "ativo" agora está aqui, porque esta é a tela de Configurações -->
+            <a class="menu-item rodape-menu ativo" href="#" aria-current="page">Configurações</a>
+        </aside>
+
+        <main class="conteudo">
+
+            <!-- MUDOU: tirei a <div> de dentro do header. Ela só era necessária na tela de
+                 Meus materiais (onde há um botão ao lado do título). Aqui o header só tem texto. -->
+            <header class="topo">
+                <h1>Perfil e Configurações</h1>
+                <p class="subtitulo">Atualize seus dados e ajuste como o TrilhaCode estuda com você</p>
+            </header>
+
+            <!-- ===== Cartão 1: Dados pessoais ===== -->
+            <section class="dados-pessoais" aria-labelledby="titulo-dados">
+
+                <!-- NOVO: <header> do cartão = avatar + título + botão (o CSS organiza em grade) -->
+                <header class="cabecalho-perfil">
+                    <span class="avatar" aria-hidden="true">M</span>
+                    <h2 id="titulo-dados">Dados pessoais</h2> <!-- MUDOU: era <p>; título de seção é h2 -->
+                    <button class="alterar-foto" type="button">Alterar foto</button> <!-- MUDOU: type="button" -->
+                </header>
+
+                <form action="#" class="form-dados-pessoais">
+                    <!-- MUDOU: label + input agora ficam juntos em um .campo (igual ao seu da tela de login) -->
+                    <div class="campo">
+                        <label for="nome">Nome completo</label>
+                        <input id="nome" name="nome" type="text" value="Mar"> <!-- value = só para o visual; depois vem do banco -->
+                    </div>
+
+                    <div class="campo">
+                        <label for="email">E-mail</label>
+                        <input id="email" name="email" type="email" value="voce@email.com"> <!-- MUDOU: type="email" -->
+                    </div>
+
+                    <button class="btn-salvar" type="submit">Salvar alterações</button> <!-- NOVO -->
+                </form>
+            </section>
+
+            <!-- ===== Cartão 2: Preferências de estudo ===== -->
+            <section class="preferencia-estudo">
+                <h2>Preferências de estudo</h2>
+                <p class="descricao">Isso personaliza as suas trilhas e as respostas da IA.</p>
+
+                <form action="#" class="form-preferencia">
+
+                    <div class="campo">
+                        <label for="como-estuda">Como você estuda hoje?</label>
+                        <select name="como-estuda" id="como-estuda">
+                            <option value="faculdade">Faculdade ou curso</option>
+                            <option value="sozinho">Estudo sozinho(a)</option>
+                        </select>
+                    </div>
+
+                    <div class="campo">
+                        <label for="nivel">Seu nível</label>
+                        <select name="nivel" id="nivel">
+                            <option value="iniciante">Iniciante</option>
+                            <option value="intermediario">Intermediário</option>
+                            <option value="avancado">Avançado</option>
+                        </select>
+                    </div>
+
+                    <!-- MUDOU: a section da comunidade foi para DENTRO do form (assim ela fica dentro do
+                         cartão branco e o interruptor é enviado junto com os outros campos).
+                         MUDOU: tirei a <div> dos textos e o <form> vazio. O CSS usa grid para alinhar. -->
+                    <section class="mulheres-tech" aria-labelledby="titulo-comunidade">
+                        <h3 class="comunidade-titulo" id="titulo-comunidade">Comunidade Mulheres na Tech</h3>
+                        <p class="comunidade-texto" id="texto-comunidade">Um espaço de apoio e incentivo. Opcional.</p>
+
+                        <label class="interruptor">
+                            <input type="checkbox" name="comunidade" aria-describedby="texto-comunidade"
+                                   aria-label="Participar da comunidade Mulheres na Tech">
+                            <span class="interruptor-trilho"></span>
+                        </label>
+                    </section>
+                </form>
+            </section>
+
+            <!-- ===== Cartão 3: Zona de risco (NOVO: estava no design e faltava no HTML) ===== -->
+            <section class="zona-risco" aria-labelledby="titulo-risco">
+                <h2 id="titulo-risco">Zona de risco</h2>
+                <p>Excluir sua conta apaga seus materiais e projetos. Não dá para desfazer.</p>
+                <button class="btn-excluir" type="button">Excluir minha conta</button>
+            </section>
+
+        </main>
+    </div>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Início - TrilhaCode</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- primeiro o base.css (o que se repete), depois o css da tela (que pode sobrescrever o base) -->
+    <link rel="stylesheet" href="base.css">
+    <link rel="stylesheet" href="inicio.css">
+</head>
+<body>
+    <!-- .layout é a caixa mãe: barra lateral e conteúdo lado a lado -->
+    <div class="layout">
+        <!-- barra lateral: é igual em todas as telas, só muda onde fica o "ativo" -->
+        <aside class="sidebar">
+            <div class="logo"><span class="logo-icone"></span>TrilhaCode</div>
+            <nav class="menu" aria-label="Menu principal">
+                <p class="menu-titulo">ESTUDAR</p>
+                <a class="menu-item ativo" href="inicio.html" aria-current="page">Início</a>
+                <a class="menu-item" href="ferramentas.html">Ferramentas</a>
+                <a class="menu-item" href="minha-trilha.html">Minha trilha</a>
+                <a class="menu-item" href="meus-materiais.html">Meus materiais</a>
+                <p class="menu-titulo">COMUNIDADE</p>
+                <a class="menu-item" href="mural-projetos.html">Mural de projetos</a>
+                <a class="menu-item" href="comunidade.html">Comunidade</a>
+                <a class="menu-item menu-item--rosa" href="mulheres-na-tech.html">Mulheres na Tech</a>
+                <a class="menu-item" href="recomendacoes.html">Recomendações</a>
+            </nav>
+            <a class="menu-item rodape-menu" href="perfil-configuracao.html">Configurações</a>
+        </aside>
+
+        <main class="conteudo">
+            <header class="topo">
+                <div>
+                    <h1>Olá, Mar!</h1> <!-- o nome vem do banco depois -->
+                    <p class="subtitulo">Pronto para continuar seus estudos?</p>
+                </div>
+            </header>
+
+            <div class="destaques">
+                <section class="cartao" aria-labelledby="titulo-continue">
+                    <span class="etiqueta etiqueta--tec">Explicar aula com IA</span>
+                    <h2 id="titulo-continue">Continue de onde parou</h2>
+                    <p class="descricao">Lógica de Programação.pdf · você parou nas estruturas de repetição.</p>
+                    <div class="barra" role="progressbar" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso na apostila"><span class="barra-preenchida" style="width: 25%"></span></div>
+                    <div class="linha-acao"><p>Página 12 de 48</p><a class="botao botao-primario" href="explicar-aula.html">Continuar</a></div>
+                </section>
+                <section class="cartao" aria-labelledby="titulo-trilha">
+                    <span class="etiqueta etiqueta--tec">Minha trilha · Iniciante</span>
+                    <h2 id="titulo-trilha">Etapa 2 de 6</h2>
+                    <p class="descricao">Variáveis e tipos de dados</p>
+                    <div class="barra" role="progressbar" aria-valuenow="33" aria-valuemin="0" aria-valuemax="100" aria-label="Progresso na trilha"><span class="barra-preenchida" style="width: 33%"></span></div>
+                    <div class="linha-acao"><a class="botao botao-secundario" href="minha-trilha.html">Ver trilha</a></div>
+                </section>
+            </div>
+
+            <section aria-labelledby="titulo-ferramentas">
+                <h2 class="titulo-secao" id="titulo-ferramentas">Ferramentas</h2>
+                <div class="grade-4">
+                <article class="card-ferramenta">
+                    <div class="capa capa--lilas"><span class="capa-tag">IA</span></div>
+                    <div class="card-corpo"><h3>Explicar aula com IA</h3><a class="botao botao-primario botao-pequeno" href="explicar-aula.html">Abrir</a></div>
+                </article>
+                <article class="card-ferramenta">
+                    <div class="capa capa--verde"><span class="capa-tag">Prática</span></div>
+                    <div class="card-corpo"><h3>Atividades e desafios</h3><a class="botao botao-primario botao-pequeno" href="atividades.html">Abrir</a></div>
+                </article>
+                <article class="card-ferramenta">
+                    <div class="capa capa--laranja"><span class="capa-tag">Vídeo</span></div>
+                    <div class="card-corpo"><h3>Vídeo a partir de texto</h3><a class="botao botao-primario botao-pequeno" href="video.html">Abrir</a></div>
+                </article>
+                <article class="card-ferramenta">
+                    <div class="capa capa--rosa"><span class="capa-tag">Revisão</span></div>
+                    <div class="card-corpo"><h3>Quiz e flashcards</h3><a class="botao botao-primario botao-pequeno" href="quiz.html">Abrir</a></div>
+                </article>
+                </div>
+            </section>
+
+            <section aria-labelledby="titulo-mural">
+                <div class="secao-topo">
+                    <h2 class="titulo-secao" id="titulo-mural">Do mural de projetos</h2>
+                    <a class="link-secao" href="mural-projetos.html">Ver mural</a>
+                </div>
+                <div class="grade-4">
+                <article class="card-projeto">
+                    <div class="card-corpo">
+                        <p class="mini-tag">Site</p>
+                        <h3>Site de receitas da vó</h3>
+                        <ul class="tecnologias"><li class="etiqueta etiqueta--tec">HTML</li><li class="etiqueta etiqueta--tec">CSS</li></ul>
+                        <span class="status status--verde">Procurando 1 pessoa</span>
+                    </div>
+                </article>
+                <article class="card-projeto">
+                    <div class="card-corpo">
+                        <p class="mini-tag">Site</p>
+                        <h3>Calculadora de notas</h3>
+                        <ul class="tecnologias"><li class="etiqueta etiqueta--tec">HTML</li><li class="etiqueta etiqueta--tec">JS</li></ul>
+                        <span class="status status--cinza">Concluído</span>
+                    </div>
+                </article>
+                <article class="card-projeto">
+                    <div class="card-corpo">
+                        <p class="mini-tag">App</p>
+                        <h3>Lista de tarefas com metas</h3>
+                        <ul class="tecnologias"><li class="etiqueta etiqueta--tec">React</li><li class="etiqueta etiqueta--tec">Firebase</li></ul>
+                        <span class="status status--azul">Em andamento</span>
+                    </div>
+                </article>
+                <article class="card-projeto">
+                    <div class="card-corpo">
+                        <p class="mini-tag">Jogo</p>
+                        <h3>Quiz de lógica de programação</h3>
+                        <ul class="tecnologias"><li class="etiqueta etiqueta--tec">JavaScript</li><li class="etiqueta etiqueta--tec">Node</li></ul>
+                        <span class="status status--verde">Procurando 1 pessoa</span>
+                    </div>
+                </article>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

@@ -1,0 +1,19 @@
+/* resumos.css - só o que é exclusivo desta tela */
+
+.resultados { display: flex; flex-direction: column; gap: 20px; }
+.cabecalho-resultado h2 { margin-top: 10px; }
+.acoes-resumo { display: flex; gap: 8px; }
+.lista-resumo { padding-left: 20px; font-size: 14px; line-height: 1.8; color: #374151; }
+
+/* mapa mental: o nó central em cima, uma linha e os ramos embaixo em 3 colunas */
+.mapa { display: flex; flex-direction: column; align-items: center; }
+.no-central { background: #4F46E5; color: #FFFFFF; font-weight: 700; border-radius: 999px; padding: 12px 28px; }
+/* as linhas que ligam o nó central aos ramos são enfeites criados pelo CSS (::before e ::after) */
+.ramos { list-style: none; width: 100%; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 24px; padding-top: 16px; position: relative; }
+/* linha horizontal que liga os 3 ramos */
+.ramos::before { content: ""; position: absolute; top: 0; left: 10%; right: 10%; height: 2px; background: #C7D2FE; }
+/* linha vertical que desce do nó central até a linha horizontal */
+.ramos::after { content: ""; position: absolute; top: -24px; left: 50%; width: 2px; height: 24px; background: #C7D2FE; }
+.ramo { border: 1px solid #E5E7EB; border-radius: 12px; padding: 16px; }
+.ramo h3 { font-size: 15px; font-weight: 700; color: #4338CA; margin-bottom: 8px; }
+.ramo p { font-size: 13px; line-height: 1.6; color: #374151; }

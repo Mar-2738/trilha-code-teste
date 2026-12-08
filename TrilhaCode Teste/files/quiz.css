@@ -1,0 +1,19 @@
+/* quiz.css - só o que é exclusivo desta tela */
+
+.quiz { padding: 32px; }
+.quiz .barra { margin-bottom: 4px; }
+
+/* a pergunta (legend) em destaque; o fieldset empilha as alternativas */
+.pergunta { display: flex; flex-direction: column; gap: 12px; }
+.pergunta legend { float: left; width: 100%; font-size: 22px; font-weight: 700; line-height: 1.35; margin: 24px 0 20px; }
+.pergunta legend + * { clear: both; }
+
+/* alternativas: radio escondido + label que vira o cartão (igual ao jeito dos chips) */
+.pergunta input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.alternativa { display: flex; align-items: center; gap: 14px; padding: 16px 18px; border: 1.5px solid #E5E7EB; border-radius: 12px; font-size: 15px; font-weight: 500; cursor: pointer; }
+.letra { color: #4B5563; font-weight: 600; }
+.pergunta input:checked + .alternativa { border: 2px solid #4F46E5; background: #F5F6FF; padding: 15.5px 17.5px; }
+.pergunta input:focus-visible + .alternativa { outline: 3px solid #111827; outline-offset: 2px; }
+
+.acoes-quiz { display: flex; justify-content: space-between; margin-top: 28px; }
+.acoes-direita { display: flex; gap: 8px; }

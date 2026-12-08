@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividades e desafios - TrilhaCode</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="base.css">
+    <link rel="stylesheet" href="painel-ferramenta.css">
+    <link rel="stylesheet" href="atividades.css">
+</head>
+<body>
+    <div class="layout">
+        <!-- barra lateral: é igual em todas as telas, só muda onde fica o "ativo" -->
+        <aside class="sidebar">
+            <div class="logo"><span class="logo-icone"></span>TrilhaCode</div>
+            <nav class="menu" aria-label="Menu principal">
+                <p class="menu-titulo">ESTUDAR</p>
+                <a class="menu-item" href="inicio.html">Início</a>
+                <a class="menu-item ativo" href="ferramentas.html" aria-current="page">Ferramentas</a>
+                <a class="menu-item" href="minha-trilha.html">Minha trilha</a>
+                <a class="menu-item" href="meus-materiais.html">Meus materiais</a>
+                <p class="menu-titulo">COMUNIDADE</p>
+                <a class="menu-item" href="mural-projetos.html">Mural de projetos</a>
+                <a class="menu-item" href="comunidade.html">Comunidade</a>
+                <a class="menu-item menu-item--rosa" href="mulheres-na-tech.html">Mulheres na Tech</a>
+                <a class="menu-item" href="recomendacoes.html">Recomendações</a>
+            </nav>
+            <a class="menu-item rodape-menu" href="perfil-configuracao.html">Configurações</a>
+        </aside>
+
+        <main class="conteudo">
+            <a class="link-voltar" href="ferramentas.html">← Ferramentas</a>
+            <header class="topo">
+                <div>
+                    <h1>Atividades e desafios</h1>
+                    <p class="subtitulo">Exercícios gerados a partir do seu material, do básico ao avançado.</p>
+                </div>
+            </header>
+
+            <div class="ferramenta">
+                <!-- painel da esquerda: eu escolho o material e as opções; o botão gera o resultado -->
+                <form action="#" method="post" class="cartao painel-material">
+                    <div>
+                        <h2>Material de estudo</h2>
+                        <p class="descricao sem-margem">Escolha um dos seus materiais.</p>
+                    </div>
+                    <fieldset>
+                        <legend class="so-leitor">Materiais</legend>
+                        <div class="materiais">
+                            <input type="radio" id="material-0" name="material" value="Lógica de Programação.pdf" checked>
+                            <label class="material" for="material-0"><strong>Lógica de Programação.pdf</strong><small>PDF · 48 páginas</small></label>
+                            <input type="radio" id="material-1" name="material" value="Introdução ao Java.pdf">
+                            <label class="material" for="material-1"><strong>Introdução ao Java.pdf</strong><small>PDF · 62 páginas</small></label>
+                            <input type="radio" id="material-2" name="material" value="Banco de Dados MySQL.pptx">
+                            <label class="material" for="material-2"><strong>Banco de Dados MySQL.pptx</strong><small>Slides · 35 slides</small></label>
+                        </div>
+                    </fieldset>
+                    <a class="link-enviar" href="meus-materiais.html">+ Enviar novo material</a>
+                    <fieldset>
+                        <legend>Nível</legend>
+                        <div class="opcoes">
+                            <input type="radio" id="nivel-0" name="nivel" value="Básico" checked>
+                            <label for="nivel-0">Básico</label>
+                            <input type="radio" id="nivel-1" name="nivel" value="Intermediário">
+                            <label for="nivel-1">Intermediário</label>
+                            <input type="radio" id="nivel-2" name="nivel" value="Avançado">
+                            <label for="nivel-2">Avançado</label>
+                        </div>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Tipo</legend>
+                        <div class="opcoes">
+                            <input type="radio" id="tipo-0" name="tipo" value="Código" checked>
+                            <label for="tipo-0">Código</label>
+                            <input type="radio" id="tipo-1" name="tipo" value="Múltipla escolha">
+                            <label for="tipo-1">Múltipla escolha</label>
+                            <input type="radio" id="tipo-2" name="tipo" value="Desafio">
+                            <label for="tipo-2">Desafio</label>
+                        </div>
+                    </fieldset>
+                    <button class="botao botao-primario botao-largo" type="submit">Gerar atividades</button>
+                </form>
+
+                <section class="cartao painel-resultado" aria-labelledby="titulo-atividades">
+                    <header class="cabecalho-resultado">
+                        <h2 id="titulo-atividades">Atividades geradas</h2>
+                        <p class="contagem">3 atividades · Lógica de Programação.pdf</p>
+                    </header>
+                    <div class="lista-atividades">
+                        <!-- atividade aberta: tem enunciado, campo de resposta e botões -->
+                        <article class="atividade atividade--aberta">
+                            <span class="etiqueta etiqueta--doc">Básico</span>
+                            <h3>Contando de 1 a 5</h3>
+                            <p>Escreva um programa que mostre os números de 1 a 5 e, no final, a soma de todos eles.</p>
+                            <form action="#" method="post">
+                                <label class="so-leitor" for="resposta-codigo">Sua resposta em código</label>
+                                <textarea id="resposta-codigo" name="resposta" rows="6" placeholder="// escreva seu código aqui"></textarea>
+                                <div class="acoes-atividade">
+                                    <button class="botao botao-secundario" type="button">Ver dica</button>
+                                    <button class="botao botao-primario" type="submit">Enviar resposta</button>
+                                </div>
+                            </form>
+                        </article>
+                    <article class="atividade">
+                        <div><span class="etiqueta etiqueta--doc">Básico</span><h3>Soma dos números pares</h3></div>
+                        <button class="botao botao-secundario botao-pequeno" type="button">Resolver</button>
+                    </article>
+                    <article class="atividade">
+                        <div><span class="etiqueta etiqueta--slides">Intermediário</span><h3>Tabuada de um número</h3></div>
+                        <button class="botao botao-secundario botao-pequeno" type="button">Resolver</button>
+                    </article>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

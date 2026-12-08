@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página do projeto - TrilhaCode</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- primeiro o base.css (o que se repete), depois o css da tela (que pode sobrescrever o base) -->
+    <link rel="stylesheet" href="base.css">
+    <link rel="stylesheet" href="pagina-projeto.css">
+</head>
+<body>
+    <!-- .layout é a caixa mãe: barra lateral e conteúdo lado a lado -->
+    <div class="layout">
+        <!-- barra lateral: é igual em todas as telas, só muda onde fica o "ativo" -->
+        <aside class="sidebar">
+            <div class="logo"><span class="logo-icone"></span>TrilhaCode</div>
+            <nav class="menu" aria-label="Menu principal">
+                <p class="menu-titulo">ESTUDAR</p>
+                <a class="menu-item" href="inicio.html">Início</a>
+                <a class="menu-item" href="ferramentas.html">Ferramentas</a>
+                <a class="menu-item" href="minha-trilha.html">Minha trilha</a>
+                <a class="menu-item" href="meus-materiais.html">Meus materiais</a>
+                <p class="menu-titulo">COMUNIDADE</p>
+                <a class="menu-item ativo" href="mural-projetos.html" aria-current="page">Mural de projetos</a>
+                <a class="menu-item" href="comunidade.html">Comunidade</a>
+                <a class="menu-item menu-item--rosa" href="mulheres-na-tech.html">Mulheres na Tech</a>
+                <a class="menu-item" href="recomendacoes.html">Recomendações</a>
+            </nav>
+            <a class="menu-item rodape-menu" href="perfil-configuracao.html">Configurações</a>
+        </aside>
+
+        <main class="conteudo">
+            <a class="link-voltar" href="mural-projetos.html">← Mural de projetos</a>
+
+            <div class="projeto">
+                <div class="projeto-principal">
+                    <article class="cartao projeto-detalhe">
+                        <div class="capa capa--laranja capa--grande"><span class="capa-tag">Site</span><span class="capa-legenda">espaço para print / capa</span></div>
+                        <div class="projeto-texto">
+                            <header class="projeto-cabecalho">
+                                <h1>Site de receitas da vó</h1>
+                                <!-- Editar e Excluir: só aparecem para quem publicou o projeto -->
+                                <div class="projeto-acoes">
+                                    <button class="botao botao-secundario botao-pequeno" type="button">Editar</button>
+                                    <button class="botao botao-secundario botao-pequeno botao-perigo" type="button">Excluir</button>
+                                </div>
+                            </header>
+                            <p class="projeto-autor"><span class="avatar" aria-hidden="true">RT</span><span><strong>Rafael T.</strong> · publicado há 3 dias</span></p>
+                            <ul class="tecnologias"><li class="etiqueta etiqueta--tec">HTML</li><li class="etiqueta etiqueta--tec">CSS</li><li class="etiqueta etiqueta--tec">JS</li></ul>
+                            <p class="projeto-descricao">Catálogo de receitas de família com busca por ingrediente. A ideia é guardar as receitas da minha avó e deixar tudo fácil de achar.</p>
+                            <h2>Onde preciso de ajuda</h2>
+                            <p class="projeto-descricao">Preciso de ajuda com o design das páginas e com a busca por ingrediente em JavaScript.</p>
+                            <a class="botao botao-secundario" href="#">Ver código no GitHub</a>
+                        </div>
+                    </article>
+
+                    <section class="cartao" aria-labelledby="titulo-comentarios">
+                        <h2 id="titulo-comentarios">Comentários (3)</h2>
+                        <p class="descricao">Converse com quem publicou e com outras pessoas.</p>
+                        <form action="#" method="post" class="form-comentario">
+                            <span class="avatar avatar--medio" aria-hidden="true">M</span>
+                            <label class="so-leitor" for="comentario">Escreva um comentário</label>
+                            <input type="text" id="comentario" name="comentario" placeholder="Escreva um comentário...">
+                            <button class="botao botao-primario" type="submit">Enviar</button>
+                        </form>
+                        <article class="comentario">
+                            <span class="avatar avatar--medio" aria-hidden="true">BA</span>
+                            <div><p class="comentario-autor"><strong>Beatriz A.</strong> <span class="tempo">· há 1 dia</span></p><p class="comentario-texto">Adorei a ideia! Posso ajudar com o layout das páginas de receita.</p></div>
+                        </article>
+                        <article class="comentario">
+                            <span class="avatar avatar--medio" aria-hidden="true">LP</span>
+                            <div><p class="comentario-autor"><strong>Lucas P.</strong> <span class="tempo">· há 2 dias</span></p><p class="comentario-texto">Você já pensou em usar flexbox para o catálogo? Ajuda bastante na busca por ingrediente.</p></div>
+                        </article>
+                        <article class="comentario">
+                            <span class="avatar avatar--medio" aria-hidden="true">AC</span>
+                            <div><p class="comentario-autor"><strong>Ana C.</strong> <span class="tempo">· há 3 dias</span></p><p class="comentario-texto">Muito bom! Se precisar de testes depois, é só chamar.</p></div>
+                        </article>
+                    </section>
+                </div>
+
+                <aside class="projeto-lateral">
+                    <section class="cartao">
+                        <span class="status status--verde">Procurando 1 pessoa</span>
+                        <p class="descricao lateral-pergunta">Quer colaborar com este projeto?</p>
+                        <button class="botao botao-primario botao-largo" type="button">Quero ajudar</button>
+                    </section>
+                    <section class="cartao">
+                        <h2>Sobre o projeto</h2>
+                        <!-- dl = lista de definições: dt é o nome, dd é o valor -->
+                        <dl class="info">
+                            <div><dt>Status</dt><dd>Em andamento</dd></div>
+                            <div><dt>Tipo de ajuda</dt><dd>Parceiros</dd></div>
+                            <div><dt>Publicado</dt><dd>há 3 dias</dd></div>
+                        </dl>
+                    </section>
+                    <section class="cartao">
+                        <h2>Quem está ajudando</h2>
+                        <p class="descricao sem-margem">Ainda ninguém. Seja a primeira pessoa a ajudar!</p>
+                    </section>
+                </aside>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
